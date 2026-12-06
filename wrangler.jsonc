@@ -1,0 +1,13 @@
+{
+  // Pick your own Worker name and R2 bucket name before deploying.
+  "name": "togetherread",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2025-04-01",
+  "workers_dev": true,
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "togetherread-library"
+    }
+  ]
+}

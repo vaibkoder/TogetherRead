@@ -1,0 +1,12 @@
+node_modules/
+dist/
+work-assets/
+.wrangler/
+.env*
+.dev.vars*
+!.dev.vars.example
+.DS_Store
+# Your own books and backups never belong in the repo.
+*.epub
+books/
+library-backup/

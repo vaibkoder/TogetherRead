@@ -1,0 +1,26 @@
+{
+  "name": "togetherread",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "npm run build && npx wrangler@4 dev",
+    "deploy": "npm run build && npx wrangler@4 deploy",
+    "install-dictionary": "node scripts/install-dictionary.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "linkedom": "^0.18.15"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
